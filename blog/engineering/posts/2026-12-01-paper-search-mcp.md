@@ -1,17 +1,17 @@
 ---
-title: "paper-search-mcp"
+title: paper-search-mcp
 date: 2026-12-01
 published:
 tags:
-  - "engineering/ai/protocols"
-  - "engineering/ai/tools"
-  - "engineering/ai/for-science"
-  - "engineering/ai/agent-skills"
-type: "repo"
-source: "https://github.com/openags/paper-search-mcp"
+  - engineering/ai/protocols
+  - engineering/ai/tools
+  - engineering/ai/for-science
+  - engineering/ai/agent-skills
+type: repo
+source: https://github.com/openags/paper-search-mcp
 author:
-summary_by: "ai"
-draft: true
+summary_by: ai
+draft: false
 ---
 [openags/paper-search-mcp: MCP, CLI, Skills for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.](https://github.com/openags/paper-search-mcp)
 
