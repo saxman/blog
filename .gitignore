@@ -19,7 +19,9 @@ blog/.obsidian/graph.json
 blog/.obsidian/cache
 blog/.obsidian/plugins/
 blog/.trash/
-# Copilot plugin: skill symlinks and caches it creates at the vault root
+# Copilot plugin: conversations, memory, prompts, skill symlinks and caches
+# it creates at the vault root
+blog/copilot/
 blog/.agents/
 blog/.claude/
 blog/.copilot/

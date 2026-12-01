@@ -15,6 +15,7 @@ configuration:
     - "**/templates/**"
     - "**/drafts/**"
     - "**/.obsidian/**"
+    - "copilot/**"
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
