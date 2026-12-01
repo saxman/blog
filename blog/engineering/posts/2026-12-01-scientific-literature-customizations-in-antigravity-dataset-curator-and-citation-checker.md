@@ -3,17 +3,17 @@ title: "Scientific Literature customizations in Antigravity: Dataset Curator and
 date: 2026-12-01
 published: 2026-12-01
 tags:
-  - "engineering/ai/for-science"
-  - "engineering/ai/agent-skills"
-type: "article"
-source: "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+  - engineering/ai/for-science
+  - engineering/ai/agent-skills
+type: article
+source: https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/
 author:
-  - "Anoushka Mazumdar"
-  - "Lindsay Willmore"
-  - "Taylan Cemgil"
-  - "Johannes Welbl"
-summary_by: "ai"
-draft: true
+  - Anoushka Mazumdar
+  - Lindsay Willmore
+  - Taylan Cemgil
+  - Johannes Welbl
+summary_by: ai
+draft: false
 ---
 [Google Antigravity: Agentic Scientific Literature Workflows](https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/)
 
