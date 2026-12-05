@@ -2,13 +2,13 @@
 title: "History: Great Flood of 1862"
 date: 2026-12-05T08:10:46-08:00
 tags:
-  - "history"
-  - "environment"
-  - "geography"
-source: "https://en.wikipedia.org/wiki/Great_Flood_of_1862"
+  - history
+  - environment
+  - geography
+source: https://en.wikipedia.org/wiki/Great_Flood_of_1862
 author:
-  - "Wikipedia"
-draft: true
+  - Wikipedia
+draft: false
 ---
 [Great Flood of 1862](https://en.wikipedia.org/wiki/Great_Flood_of_1862)
 
