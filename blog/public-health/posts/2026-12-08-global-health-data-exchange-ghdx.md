@@ -1,14 +1,14 @@
 ---
-title: "Global Health Data Exchange (GHDx)"
+title: Global Health Data Exchange (GHDx)
 date: 2026-12-08
 published:
 tags:
-  - "public-health/disease-modeling"
-type: "dataset"
-source: "https://www.healthdata.org/data-tools-practices/data-sources"
+  - public-health/disease-modeling
+type: dataset
+source: https://www.healthdata.org/data-tools-practices/data-sources
 author:
-summary_by: "ai"
-draft: true
+summary_by: ai
+draft: false
 ---
 [Data sources](https://www.healthdata.org/data-tools-practices/data-sources)
 
