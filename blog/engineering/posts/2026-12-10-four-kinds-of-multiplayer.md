@@ -1,16 +1,16 @@
 ---
-title: "Four Kinds of Multiplayer"
+title: Four Kinds of Multiplayer
 date: 2026-12-10
 published: 2026-11-30
 tags:
-  - "engineering/ai/agent-skills"
-  - "engineering/ai/harnesses"
-type: "article"
-source: "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+  - engineering/ai/agent-skills
+  - engineering/ai/harnesses
+type: article
+source: https://www.oneusefulthing.org/p/the-organizational-ai-gap
 author:
-  - "Ethan Mollick"
-summary_by: "ai"
-draft: true
+  - Ethan Mollick
+summary_by: ai
+draft: false
 ---
 [The Organizational AI Gap](https://www.oneusefulthing.org/p/the-organizational-ai-gap)
 
