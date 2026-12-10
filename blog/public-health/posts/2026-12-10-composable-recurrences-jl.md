@@ -1,16 +1,16 @@
 ---
-title: "ComposableRecurrences.jl"
+title: ComposableRecurrences.jl
 date: 2026-12-10
 published:
 tags:
-  - "public-health/disease-modeling"
-  - "engineering/ai/for-science"
-type: "article"
-source: "https://samabbott.co.uk/posts/2026-12-08-composable-recurrences/"
+  - public-health/disease-modeling
+  - engineering/ai/for-science
+type: article
+source: https://samabbott.co.uk/posts/2026-12-08-composable-recurrences/
 author:
-  - "Sam Abbott"
-summary_by: "ai"
-draft: true
+  - Sam Abbott
+summary_by: ai
+draft: false
 ---
 [ComposableRecurrences.jl: Composable and differentiable recurrences and convolutions in Julia.](https://samabbott.co.uk/posts/2026-12-08-composable-recurrences/)
 
