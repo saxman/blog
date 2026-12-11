@@ -1,19 +1,19 @@
 ---
-title: "The title is not shown in this excerpt."
+title: The title is not shown in this excerpt.
 date: 2026-12-11
 published:
 tags:
-  - "engineering/ai/for-science"
-type: "paper"
-source: "https://www.cell.com/cell/fulltext/S0092-8674(26)01005-6"
+  - engineering/ai/for-science
+type: paper
+source: https://www.cell.com/cell/fulltext/S0092-8674(26)01005-6
 author:
-  - "Ayush Noori"
-  - "Nic Fishman"
-  - "Ada Fang"
-  - "Lukas Fesser"
-  - "Marinka Zitnik"
-summary_by: "ai"
-draft: true
+  - Ayush Noori
+  - Nic Fishman
+  - Ada Fang
+  - Lukas Fesser
+  - Marinka Zitnik
+summary_by: ai
+draft: false
 ---
 [World models for biomedicine](https://www.cell.com/cell/fulltext/S0092-8674(26)01005-6)
 
