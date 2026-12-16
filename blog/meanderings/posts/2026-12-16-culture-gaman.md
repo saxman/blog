@@ -2,14 +2,14 @@
 title: "Culture: Gaman"
 date: 2026-12-16T15:33:57-08:00
 tags:
-  - "culture/japan"
-  - "language/japanese"
-  - "philosophy/buddhism"
-  - "series/word-of-the-day"
-source: "https://en.wikipedia.org/wiki/Gaman_(term)"
+  - culture/japan
+  - language/japanese
+  - philosophy/buddhism
+  - series/word-of-the-day
+source: https://en.wikipedia.org/wiki/Gaman_(term)
 author:
-  - "Wikipedia"
-draft: true
+  - Wikipedia
+draft: false
 ---
 [Gaman (term)](https://en.wikipedia.org/wiki/Gaman_(term))
 
