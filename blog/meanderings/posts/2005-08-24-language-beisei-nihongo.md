@@ -1,5 +1,5 @@
 ---
-title: "Language: Beisei nihongo"
+title: "Language: Beisei nihongo — American-Made Japanese"
 date: 2005-08-24T14:58:00Z
 tags:
   - language/japanese

@@ -1,5 +1,5 @@
 ---
-title: "Language: Mottainai"
+title: "Language: Mottainai — Regret over Waste"
 date: 2006-10-08T00:31:00Z
 tags:
   - language/japanese

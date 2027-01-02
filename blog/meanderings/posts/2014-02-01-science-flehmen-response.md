@@ -1,5 +1,5 @@
 ---
-title: "Science: Flehmen response"
+title: "Science: Flehmen Response — The Lip-Curl Sniff of Animals"
 date: 2014-02-01T01:40:00Z
 tags:
   - science/biology

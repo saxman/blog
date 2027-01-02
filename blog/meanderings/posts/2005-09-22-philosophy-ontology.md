@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Ontology"
+title: "Philosophy: Ontology — The Study of Being"
 date: 2005-09-22T20:40:00Z
 tags:
   - philosophy

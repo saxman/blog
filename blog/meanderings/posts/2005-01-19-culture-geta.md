@@ -1,5 +1,5 @@
 ---
-title: "Culture: Geta"
+title: "Culture: Geta — Japanese Wooden Clogs"
 date: 2005-01-19T07:36:00Z
 tags:
   - language/japanese

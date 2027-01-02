@@ -1,5 +1,5 @@
 ---
-title: "History: Yayoi period"
+title: "History: Yayoi Period — Rice Farming Comes to Japan"
 date: 2005-08-03T14:29:00Z
 tags:
   - history

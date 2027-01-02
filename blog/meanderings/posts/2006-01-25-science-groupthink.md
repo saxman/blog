@@ -1,5 +1,5 @@
 ---
-title: "Science: Groupthink"
+title: "Science: Groupthink — When Consensus Overrides Judgment"
 date: 2006-01-25T22:15:00Z
 tags:
   - science/psychology

@@ -1,5 +1,5 @@
 ---
-title: "Arts: Bokeh"
+title: "Arts: Bokeh — The Aesthetics of Photographic Blur"
 date: 2009-04-26T13:05:00Z
 tags:
   - arts/photography

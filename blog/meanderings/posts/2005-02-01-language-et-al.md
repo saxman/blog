@@ -1,5 +1,5 @@
 ---
-title: "Language: Et al."
+title: "Language: Et al. — \"And Others\""
 date: 2005-02-01T21:44:00Z
 tags:
   - language/latin

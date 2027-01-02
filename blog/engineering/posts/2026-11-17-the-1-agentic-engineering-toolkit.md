@@ -1,5 +1,5 @@
 ---
-title: "The #1 agentic engineering toolkit"
+title: "Everything Claude Code (ECC): An Operating Layer for Coding Agent Harnesses"
 date: 2026-11-17
 tags:
   - engineering/ai/harnesses

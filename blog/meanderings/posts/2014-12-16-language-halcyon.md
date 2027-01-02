@@ -1,5 +1,5 @@
 ---
-title: "Language: halcyon"
+title: "Language: Halcyon — Calm, Idyllic Days"
 date: 2014-12-16T20:51:00Z
 tags:
   - language/english

@@ -1,5 +1,5 @@
 ---
-title: "Language: Tsute"
+title: "Language: Tsute — Connections and Intermediaries"
 date: 2005-08-24T14:58:00Z
 tags:
   - language/japanese

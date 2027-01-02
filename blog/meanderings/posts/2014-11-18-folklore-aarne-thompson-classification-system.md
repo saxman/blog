@@ -1,5 +1,5 @@
 ---
-title: "Folklore: Aarne–Thompson classification system"
+title: "Folklore: Aarne–Thompson Classification — An Index of Folktale Types"
 date: 2014-11-18T00:18:00Z
 tags:
   - folklore

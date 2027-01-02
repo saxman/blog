@@ -1,5 +1,5 @@
 ---
-title: "allenai/asta-autodiscovery"
+title: "Asta AutoDiscovery: Data-Driven Scientific Discovery via Bayesian Surprise"
 date: 2026-11-03
 tags:
   - engineering/ai/for-science

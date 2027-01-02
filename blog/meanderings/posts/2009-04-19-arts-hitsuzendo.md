@@ -1,5 +1,5 @@
 ---
-title: "Arts: Hitsuzendo"
+title: "Arts: Hitsuzendo — Zen Through the Brush"
 date: 2009-04-19T14:02:00Z
 tags:
   - philosophy/buddhism

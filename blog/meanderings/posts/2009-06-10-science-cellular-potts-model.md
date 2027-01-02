@@ -1,5 +1,5 @@
 ---
-title: "Science: Cellular Potts model"
+title: "Science: Cellular Potts Model — Simulating Cell Behavior on a Lattice"
 date: 2009-06-10T13:59:00Z
 tags:
   - science/complex-systems

@@ -1,5 +1,5 @@
 ---
-title: "Science: Fata Morgana (mirage)"
+title: "Science: Fata Morgana — A Complex Superior Mirage"
 date: 2014-01-10T09:34:00Z
 tags:
   - science/physics

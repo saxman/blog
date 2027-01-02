@@ -1,5 +1,5 @@
 ---
-title: "Travel: Meteora"
+title: "Travel: Meteora — Greece's Cliff-Top Monasteries"
 date: 2014-01-09T18:36:00Z
 tags:
   - travel

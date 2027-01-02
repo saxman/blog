@@ -1,5 +1,5 @@
 ---
-title: "Language: Vivarium"
+title: "Language: Vivarium — An Enclosure for Keeping Live Animals"
 date: 2005-08-29T14:40:00Z
 tags:
   - language/english

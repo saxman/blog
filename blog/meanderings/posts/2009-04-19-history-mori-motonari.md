@@ -1,5 +1,5 @@
 ---
-title: "History: Mōri Motonari"
+title: "History: Mōri Motonari — The Warlord and the Lesson of Three Arrows"
 date: 2009-04-19T11:43:00Z
 tags:
   - history

@@ -1,5 +1,5 @@
 ---
-title: "Language: Mizuhiki"
+title: "Language: Mizuhiki — Decorative Japanese Paper Cord"
 date: 2005-12-07T20:29:00Z
 tags:
   - language/japanese

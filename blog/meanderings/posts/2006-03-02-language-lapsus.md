@@ -1,5 +1,5 @@
 ---
-title: "Language: Lapsus"
+title: "Language: Lapsus — A Slip of the Tongue or Pen"
 date: 2006-03-02T15:32:00Z
 tags:
   - language/french

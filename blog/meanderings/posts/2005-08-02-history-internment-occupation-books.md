@@ -1,5 +1,5 @@
 ---
-title: "History: Internment/Occupation Books"
+title: "History: Internment/Occupation Books — Novels of Wartime Internment and Occupation"
 date: 2005-08-02T14:47:00Z
 tags:
   - history

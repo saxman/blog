@@ -1,5 +1,5 @@
 ---
-title: "The Hugging Face Course"
+title: "The Hugging Face Course: Learn LLMs and NLP with Hugging Face Libraries"
 date: 2026-11-03
 tags:
   - engineering/ai/training

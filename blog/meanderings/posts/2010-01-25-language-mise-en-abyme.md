@@ -1,5 +1,5 @@
 ---
-title: "Language: Mise en abyme"
+title: "Language: Mise en abyme — A Story Within a Story"
 date: 2010-01-25T04:29:00Z
 tags:
   - language/french

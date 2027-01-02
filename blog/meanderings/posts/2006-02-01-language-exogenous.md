@@ -1,5 +1,5 @@
 ---
-title: "Language: Exogenous"
+title: "Language: Exogenous — Originating from Outside"
 date: 2006-02-01T18:43:00Z
 tags:
   - language/english

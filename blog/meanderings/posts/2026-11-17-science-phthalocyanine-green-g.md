@@ -1,5 +1,5 @@
 ---
-title: "Science: Phthalocyanine green G"
+title: "Science: Phthalocyanine Green G — A Synthetic Green Pigment"
 date: 2026-11-17T18:13:50-08:00
 tags:
   - science

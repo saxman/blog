@@ -1,5 +1,5 @@
 ---
-title: "Geography: U.S. Route 12"
+title: "Geography: U.S. Route 12 — A Cross-Country Highway from Washington to Michigan"
 date: 2026-11-30T18:53:28-08:00
 tags:
   - geography

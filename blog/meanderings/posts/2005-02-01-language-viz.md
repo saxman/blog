@@ -1,5 +1,5 @@
 ---
-title: "Language: Viz."
+title: "Language: Viz. — \"Namely\""
 date: 2005-02-01T21:44:00Z
 tags:
   - language/latin

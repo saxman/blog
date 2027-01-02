@@ -1,5 +1,5 @@
 ---
-title: "Mathematics: De Morgan's laws"
+title: "Mathematics: De Morgan's Laws — Negating AND and OR"
 date: 2009-06-01T17:58:00Z
 tags:
   - science/computer-science

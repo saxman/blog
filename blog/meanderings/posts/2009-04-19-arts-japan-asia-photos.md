@@ -1,5 +1,5 @@
 ---
-title: "Arts: Japan (Asia) Photos"
+title: "Arts: Japan (Asia) Photos — A Flickr Photostream of Japan and Asia"
 date: 2009-04-19T12:16:00Z
 tags:
   - arts/photography

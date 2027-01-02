@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Ensō"
+title: "Philosophy: Ensō — The Zen Circle"
 date: 2009-04-19T14:06:00Z
 tags:
   - philosophy/buddhism

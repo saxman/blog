@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Zazen"
+title: "Philosophy: Zazen — Seated Zen Meditation"
 date: 2009-04-19T13:49:00Z
 tags:
   - philosophy/buddhism

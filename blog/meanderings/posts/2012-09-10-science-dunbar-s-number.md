@@ -1,5 +1,5 @@
 ---
-title: "Science: Dunbar's number"
+title: "Science: Dunbar's Number — The Limit on Stable Relationships"
 date: 2012-09-10T17:03:00Z
 tags:
   - science/psychology

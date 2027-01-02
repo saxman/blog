@@ -1,5 +1,5 @@
 ---
-title: "History: Possibly a Good Book"
+title: "History: Possibly a Good Book — Stacy Schiff's A Great Improvisation on Franklin in France"
 date: 2005-08-30T15:35:00Z
 tags:
   - history

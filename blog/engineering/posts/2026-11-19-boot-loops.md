@@ -1,5 +1,5 @@
 ---
-title: BootLoops
+title: "BootLoops: A Claude-Built Harness for Exact Scientific Calculations"
 date: 2026-11-19
 published: 2026-09-30
 tags:

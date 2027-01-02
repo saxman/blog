@@ -1,5 +1,5 @@
 ---
-title: "Food: Amarone"
+title: "Food: Amarone — Italy's Dried-Grape Red Wine"
 date: 2014-08-07T01:22:00Z
 tags:
   - food/wine

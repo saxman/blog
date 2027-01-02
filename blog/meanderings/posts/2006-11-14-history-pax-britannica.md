@@ -1,5 +1,5 @@
 ---
-title: "History: Pax Britannica"
+title: "History: Pax Britannica — The Century of British Imperial Peace"
 date: 2006-11-14T16:54:00Z
 tags:
   - history

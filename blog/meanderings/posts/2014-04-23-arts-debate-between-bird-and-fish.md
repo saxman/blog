@@ -1,5 +1,5 @@
 ---
-title: "Arts: Debate between bird and fish"
+title: "Arts: Debate Between Bird and Fish — A Sumerian Literary Dispute"
 date: 2014-04-23T23:46:00Z
 tags:
   - arts/literature

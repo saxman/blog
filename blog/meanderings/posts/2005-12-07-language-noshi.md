@@ -1,5 +1,5 @@
 ---
-title: "Language: Noshi"
+title: "Language: Noshi — Japanese Ceremonial Gift Ornament"
 date: 2005-12-07T20:29:00Z
 tags:
   - language/japanese

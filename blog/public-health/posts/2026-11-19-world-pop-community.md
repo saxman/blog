@@ -1,5 +1,5 @@
 ---
-title: WorldPop Community
+title: "WorldPop Community: A Forum for Open Geospatial Population Data"
 date: 2026-11-19
 published:
 tags:

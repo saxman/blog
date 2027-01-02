@@ -1,5 +1,5 @@
 ---
-title: "Language: Defeasible"
+title: "Language: Defeasible — Capable of Being Annulled"
 date: 2009-05-05T15:40:00Z
 tags:
   - language/english

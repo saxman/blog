@@ -1,5 +1,5 @@
 ---
-title: "Language: Erudite"
+title: "Language: Erudite — Deeply Learned"
 date: 2006-09-13T19:59:00Z
 tags:
   - language/english

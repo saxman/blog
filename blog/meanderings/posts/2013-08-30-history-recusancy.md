@@ -1,5 +1,5 @@
 ---
-title: "History: Recusancy"
+title: "History: Recusancy — Refusing to Attend the Church of England"
 date: 2013-08-30T16:59:00Z
 tags:
   - history

@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Whataboutism"
+title: "Philosophy: Whataboutism — Deflecting Criticism with Counter-Accusations"
 date: 2021-07-11T19:49:00Z
 tags:
   - language/english

@@ -1,5 +1,5 @@
 ---
-title: "Culture: Furoshiki"
+title: "Culture: Furoshiki — Japanese Wrapping Cloth"
 date: 2005-01-19T07:36:00Z
 tags:
   - language/japanese

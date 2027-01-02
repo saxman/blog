@@ -1,5 +1,5 @@
 ---
-title: "Advancing the next era of national science"
+title: "Advancing the Next Era of National Science: OpenAI and the DOE Genesis Mission"
 date: 2026-11-03
 tags:
   - engineering/ai/for-science

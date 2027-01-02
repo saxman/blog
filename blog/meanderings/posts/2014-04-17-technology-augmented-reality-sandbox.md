@@ -1,5 +1,5 @@
 ---
-title: "Technology: Augmented Reality Sandbox"
+title: "Technology: Augmented Reality Sandbox — Projected Topography on Real Sand"
 date: 2014-04-17T18:50:00Z
 tags:
   - technology

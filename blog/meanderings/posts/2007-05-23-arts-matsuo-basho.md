@@ -1,5 +1,5 @@
 ---
-title: "Arts: Matsuo Bashō"
+title: "Arts: Matsuo Bashō — Master of Haiku"
 date: 2007-05-23T12:14:00Z
 tags:
   - arts/poetry

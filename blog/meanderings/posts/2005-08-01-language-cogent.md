@@ -1,5 +1,5 @@
 ---
-title: "Language: Cogent"
+title: "Language: Cogent — Clear and Convincing"
 date: 2005-08-01T21:07:00Z
 tags:
   - language/english

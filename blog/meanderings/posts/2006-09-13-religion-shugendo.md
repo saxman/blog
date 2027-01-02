@@ -1,5 +1,5 @@
 ---
-title: "Religion: Shugendo"
+title: "Religion: Shugendō — Japanese Mountain Asceticism"
 date: 2006-09-13T02:33:00Z
 tags:
   - religion

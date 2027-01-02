@@ -1,5 +1,5 @@
 ---
-title: "Language: Yamato Damashi"
+title: "Language: Yamato Damashii — The \"Japanese Spirit\""
 date: 2007-01-18T15:50:00Z
 tags:
   - language/japanese

@@ -1,5 +1,5 @@
 ---
-title: "Science: Endosymbiotic theory"
+title: "Science: Endosymbiotic Theory — How Mitochondria and Chloroplasts Evolved"
 date: 2007-03-30T18:43:00Z
 tags:
   - science/biology

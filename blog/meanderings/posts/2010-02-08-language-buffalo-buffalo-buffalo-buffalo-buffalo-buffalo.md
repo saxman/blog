@@ -1,5 +1,5 @@
 ---
-title: "Language: Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo"
+title: "Language: Buffalo buffalo Buffalo buffalo buffalo buffalo Buffalo buffalo — A Grammatical Sentence of One Word"
 date: 2010-02-08T01:57:00Z
 tags:
   - linguistics

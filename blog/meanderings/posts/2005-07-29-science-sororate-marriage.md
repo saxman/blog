@@ -1,5 +1,5 @@
 ---
-title: "Science: Sororate marriage"
+title: "Science: Sororate Marriage — Marrying a Deceased Wife's Sister"
 date: 2005-07-29T14:25:00Z
 tags:
   - science/anthropology

@@ -1,5 +1,5 @@
 ---
-title: "Culture: Mahatma Gandhi"
+title: "Culture: Mahatma Gandhi — Leader of Indian Nonviolent Resistance"
 date: 2006-11-14T16:44:00Z
 tags:
   - culture/india

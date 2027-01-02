@@ -1,5 +1,5 @@
 ---
-title: "Language: O-kyaku"
+title: "Language: O-kyaku — The Honored Guest or Customer"
 date: 2007-05-16T23:31:00Z
 tags:
   - language/japanese

@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Modus tollens"
+title: "Philosophy: Modus tollens — Denying the Consequent"
 date: 2005-08-02T18:59:00Z
 tags:
   - philosophy/logic

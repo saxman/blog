@@ -1,5 +1,5 @@
 ---
-title: "Awesome Agent Skills"
+title: "Awesome Agent Skills: A Curated List of Real-World Agent Skills"
 date: 2026-11-03
 tags:
   - engineering/ai/agent-skills

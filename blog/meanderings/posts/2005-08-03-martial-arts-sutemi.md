@@ -1,5 +1,5 @@
 ---
-title: "Martial Arts: Sutemi"
+title: "Martial Arts: Sutemi — Self-Abandonment and Sacrifice"
 date: 2005-08-03T15:29:00Z
 tags:
   - martial-arts

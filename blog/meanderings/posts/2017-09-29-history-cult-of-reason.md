@@ -1,5 +1,5 @@
 ---
-title: "History: Cult of Reason"
+title: "History: Cult of Reason — Revolutionary France's Atheist State Religion"
 date: 2017-09-29T16:26:00Z
 tags:
   - history

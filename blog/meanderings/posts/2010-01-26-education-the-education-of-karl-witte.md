@@ -1,5 +1,5 @@
 ---
-title: "Education: The education of Karl Witte"
+title: "Education: The Education of Karl Witte — Raising a Child Prodigy"
 date: 2010-01-26T04:00:00Z
 tags:
   - education

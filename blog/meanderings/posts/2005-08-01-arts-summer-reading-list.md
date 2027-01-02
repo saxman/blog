@@ -1,5 +1,5 @@
 ---
-title: "Arts: Summer Reading List"
+title: "Arts: Summer Reading List — Burroughs and Other Classics"
 date: 2005-08-01T01:05:00Z
 tags:
   - arts/literature

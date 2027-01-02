@@ -1,5 +1,5 @@
 ---
-title: "Language: Thaumaturge"
+title: "Language: Thaumaturge — A Worker of Miracles"
 date: 2005-08-18T14:29:00Z
 tags:
   - language/english

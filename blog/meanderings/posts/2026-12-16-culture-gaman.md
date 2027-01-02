@@ -1,5 +1,5 @@
 ---
-title: "Culture: Gaman"
+title: "Culture: Gaman — Enduring the Unbearable with Dignity"
 date: 2026-12-16T15:33:57-08:00
 tags:
   - culture/japan

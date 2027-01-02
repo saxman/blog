@@ -1,5 +1,5 @@
 ---
-title: "Food: Kaiseki"
+title: "Food: Kaiseki — Traditional Japanese Multi-Course Dining"
 date: 2009-04-19T14:03:00Z
 tags:
   - food

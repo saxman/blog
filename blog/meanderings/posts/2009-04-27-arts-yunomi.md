@@ -1,5 +1,5 @@
 ---
-title: "Arts: Yunomi"
+title: "Arts: Yunomi — The Japanese Teacup"
 date: 2009-04-27T01:52:00Z
 tags:
   - arts/ceramics

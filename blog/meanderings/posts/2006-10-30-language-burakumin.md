@@ -1,5 +1,5 @@
 ---
-title: "Language: Burakumin"
+title: "Language: Burakumin — Japan's Historical Outcaste Group"
 date: 2006-10-30T17:45:00Z
 tags:
   - language/japanese

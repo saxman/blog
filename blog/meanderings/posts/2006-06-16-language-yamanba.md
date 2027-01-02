@@ -1,5 +1,5 @@
 ---
-title: "Language: Yamanba"
+title: "Language: Yamanba — An Extreme Ganguro Fashion Style"
 date: 2006-06-16T20:38:00Z
 tags:
   - language/japanese

@@ -1,5 +1,5 @@
 ---
-title: "Religion: Kiss of Judas"
+title: "Religion: Kiss of Judas — The Betrayal Disguised as Friendship"
 date: 2015-04-17T07:59:00Z
 tags:
   - religion

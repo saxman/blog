@@ -1,5 +1,5 @@
 ---
-title: "Martial Arts: Zanshin"
+title: "Martial Arts: Zanshin — Lingering Awareness and Follow-Through"
 date: 2005-08-03T15:29:00Z
 tags:
   - martial-arts

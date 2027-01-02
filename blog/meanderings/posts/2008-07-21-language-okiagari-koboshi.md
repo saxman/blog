@@ -1,5 +1,5 @@
 ---
-title: "Language: Okiagari-koboshi"
+title: "Language: Okiagari-koboshi — The Japanese Self-Righting Doll"
 date: 2008-07-21T00:12:00Z
 tags:
   - language/japanese

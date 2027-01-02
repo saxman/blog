@@ -1,5 +1,5 @@
 ---
-title: "Language: Ad hoc"
+title: "Language: Ad hoc — \"For This Purpose\""
 date: 2008-07-21T00:26:00Z
 tags:
   - language/latin

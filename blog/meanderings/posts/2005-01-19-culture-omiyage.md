@@ -1,5 +1,5 @@
 ---
-title: "Culture: Omiyage"
+title: "Culture: Omiyage — Japanese Souvenir Gifts"
 date: 2005-01-19T07:36:00Z
 tags:
   - language/japanese

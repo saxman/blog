@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Semiotics"
+title: "Philosophy: Semiotics — The Study of Signs and Meaning"
 date: 2010-04-05T19:16:00Z
 tags:
   - philosophy

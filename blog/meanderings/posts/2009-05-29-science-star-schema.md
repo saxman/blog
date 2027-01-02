@@ -1,5 +1,5 @@
 ---
-title: "Science: Star schema"
+title: "Science: Star Schema — A Simple Data Warehouse Design"
 date: 2009-05-29T21:34:00Z
 tags:
   - science/computer-science

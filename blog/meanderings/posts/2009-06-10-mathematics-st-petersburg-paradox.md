@@ -1,5 +1,5 @@
 ---
-title: "Mathematics: St. Petersburg paradox"
+title: "Mathematics: St. Petersburg Paradox — A Game of Infinite Expected Value"
 date: 2009-06-10T02:05:00Z
 tags:
   - mathematics

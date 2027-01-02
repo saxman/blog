@@ -1,5 +1,5 @@
 ---
-title: "Science: Harry Harlow"
+title: "Science: Harry Harlow — Rhesus Monkey Experiments on Maternal Attachment"
 date: 2015-08-20T04:08:00Z
 tags:
   - science/psychology

@@ -1,5 +1,5 @@
 ---
-title: "Arts: Geiko, Geisha, and Maiko"
+title: "Arts: Geiko, Geisha, and Maiko — Photos of Japan's Traditional Entertainers"
 date: 2009-04-19T12:00:00Z
 tags:
   - arts/photography

@@ -1,5 +1,5 @@
 ---
-title: "Food: Japanese and Korean Teas"
+title: "Food: Japanese and Korean Teas — A Glossary of Grain and Leaf Teas"
 date: 2004-09-21T20:15:00Z
 tags:
   - food/tea

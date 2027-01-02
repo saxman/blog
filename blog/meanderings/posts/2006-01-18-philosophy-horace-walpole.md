@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Horace Walpole"
+title: "Philosophy: Horace Walpole — \"The World Is a Comedy to Those Who Think\""
 date: 2006-01-18T12:18:00Z
 tags:
   - philosophy

@@ -1,5 +1,5 @@
 ---
-title: "Culture: Factoids"
+title: "Culture: Factoids — Surprising Statistics on American Homes and Healthcare"
 date: 2005-08-22T18:42:00Z
 tags:
   - culture

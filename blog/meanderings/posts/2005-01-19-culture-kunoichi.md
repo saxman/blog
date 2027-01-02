@@ -1,5 +1,5 @@
 ---
-title: "Culture: Kunoichi"
+title: "Culture: Kunoichi — Female Ninja"
 date: 2005-01-19T07:36:00Z
 tags:
   - language/japanese

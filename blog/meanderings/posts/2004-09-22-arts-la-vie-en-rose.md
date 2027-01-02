@@ -1,5 +1,5 @@
 ---
-title: "Arts: La Vie En Rose"
+title: "Arts: La Vie En Rose — Lyrics to Édith Piaf's Chanson"
 date: 2004-09-22T21:07:00Z
 tags:
   - arts/music

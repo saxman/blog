@@ -1,5 +1,5 @@
 ---
-title: "Science: Avoirdupois"
+title: "Science: Avoirdupois — The Pound-and-Ounce Weight System"
 date: 2014-04-10T00:46:00Z
 tags:
   - science

@@ -1,5 +1,5 @@
 ---
-title: "History: Rachel Plummer"
+title: "History: Rachel Plummer — Comanche Captive and Narrative Author"
 date: 2017-10-08T21:15:00Z
 tags:
   - history

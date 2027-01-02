@@ -1,5 +1,5 @@
 ---
-title: Agent Communication Protocol (ACP)
+title: "Agent Communication Protocol (ACP): An Open Standard for Agent Interoperability"
 date: 2026-11-17
 published:
 tags:

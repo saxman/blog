@@ -1,5 +1,5 @@
 ---
-title: AutoResearchClaw
+title: "AutoResearchClaw: An Autonomous Pipeline from Research Topic to Paper"
 date: 2026-11-17
 published:
 tags:

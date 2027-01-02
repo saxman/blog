@@ -1,5 +1,5 @@
 ---
-title: "Language: Damnatio memoriae"
+title: "Language: Damnatio memoriae — Erasure from Public Memory"
 date: 2005-08-01T21:07:00Z
 tags:
   - language/latin

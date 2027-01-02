@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Japanese aesthetics"
+title: "Philosophy: Japanese Aesthetics — Wabi-sabi, Yūgen, and More"
 date: 2009-04-19T14:07:00Z
 tags:
   - philosophy/aesthetics

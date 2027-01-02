@@ -1,5 +1,5 @@
 ---
-title: "Arts: Haruki Murakami"
+title: "Arts: Haruki Murakami — Bestselling Japanese Novelist"
 date: 2005-01-11T16:51:00Z
 tags:
   - arts/literature

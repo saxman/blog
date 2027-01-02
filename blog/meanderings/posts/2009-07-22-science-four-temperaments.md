@@ -1,5 +1,5 @@
 ---
-title: "Science: Four Temperaments"
+title: "Science: Four Temperaments — Personality Types from the Ancient Humors"
 date: 2009-07-22T01:52:00Z
 tags:
   - science/psychology

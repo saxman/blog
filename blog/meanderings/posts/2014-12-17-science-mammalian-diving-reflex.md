@@ -1,5 +1,5 @@
 ---
-title: "Science: Mammalian diving reflex"
+title: "Science: Mammalian Diving Reflex — How the Body Adapts Underwater"
 date: 2014-12-17T17:14:00Z
 tags:
   - science/biology

@@ -1,5 +1,5 @@
 ---
-title: "Arts: Besame Mucho"
+title: "Arts: Bésame Mucho — The Classic Mexican Bolero"
 date: 2010-06-22T17:03:00Z
 tags:
   - arts/music

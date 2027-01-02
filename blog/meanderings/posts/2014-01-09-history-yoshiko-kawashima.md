@@ -1,5 +1,5 @@
 ---
-title: "History: Yoshiko Kawashima"
+title: "History: Yoshiko Kawashima — The Manchu Princess Who Spied for Japan"
 date: 2014-01-09T18:35:00Z
 tags:
   - history

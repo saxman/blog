@@ -1,5 +1,5 @@
 ---
-title: "Language: Yamato nadeshiko"
+title: "Language: Yamato Nadeshiko — The Idealized Japanese Woman"
 date: 2007-03-08T01:54:00Z
 tags:
   - language/japanese

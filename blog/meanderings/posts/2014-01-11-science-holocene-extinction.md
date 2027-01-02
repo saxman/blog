@@ -1,5 +1,5 @@
 ---
-title: "Science: Holocene extinction"
+title: "Science: Holocene Extinction — The Sixth Mass Extinction"
 date: 2014-01-11T05:19:00Z
 tags:
   - science/biology

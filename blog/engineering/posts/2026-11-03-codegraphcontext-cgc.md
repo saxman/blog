@@ -1,5 +1,5 @@
 ---
-title: "CodeGraphContext (CGC)"
+title: "CodeGraphContext (CGC): A Code Graph MCP Server for AI Assistants"
 date: 2026-11-03
 tags:
   - engineering/ai/tools

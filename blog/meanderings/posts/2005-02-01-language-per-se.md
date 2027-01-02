@@ -1,5 +1,5 @@
 ---
-title: "Language: Per se"
+title: "Language: Per se — \"By Itself\""
 date: 2005-02-01T21:44:00Z
 tags:
   - language/latin

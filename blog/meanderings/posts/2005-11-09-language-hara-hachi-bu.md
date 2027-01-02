@@ -1,5 +1,5 @@
 ---
-title: "Language: Hara Hachi Bu"
+title: "Language: Hara Hachi Bu — Eat Until 80% Full"
 date: 2005-11-09T21:59:00Z
 tags:
   - language/japanese

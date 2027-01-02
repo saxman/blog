@@ -1,5 +1,5 @@
 ---
-title: "Religion: Shimenawa"
+title: "Religion: Shimenawa — Sacred Shinto Straw Ropes"
 date: 2009-06-11T02:19:00Z
 tags:
   - religion

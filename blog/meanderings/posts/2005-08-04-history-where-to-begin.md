@@ -1,5 +1,5 @@
 ---
-title: "History: Where to Begin...?"
+title: "History: Where to Begin...? — TIME's 100 Most Influential People of the Century"
 date: 2005-08-04T19:54:00Z
 tags:
   - history

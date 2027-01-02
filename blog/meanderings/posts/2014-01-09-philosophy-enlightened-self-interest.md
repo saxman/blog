@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Enlightened self-interest"
+title: "Philosophy: Enlightened Self-Interest — Doing Well by Doing Good"
 date: 2014-01-09T18:29:00Z
 tags:
   - philosophy/ethics

@@ -1,5 +1,5 @@
 ---
-title: "Religion: Syncretism"
+title: "Religion: Syncretism — Blending Religious Traditions"
 date: 2008-07-21T00:07:00Z
 tags:
   - language/english

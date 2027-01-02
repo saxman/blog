@@ -1,5 +1,5 @@
 ---
-title: "Language: Oekaki"
+title: "Language: Oekaki — Japanese Drawing and Doodling"
 date: 2005-11-22T16:37:00Z
 tags:
   - language/japanese

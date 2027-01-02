@@ -1,5 +1,5 @@
 ---
-title: "Language: SPQR"
+title: "Language: SPQR — The Senate and People of Rome"
 date: 2006-09-13T15:55:00Z
 tags:
   - language/latin

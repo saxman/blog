@@ -1,5 +1,5 @@
 ---
-title: "Science: Syntactic sugar"
+title: "Science: Syntactic Sugar — Syntax That Makes Code Sweeter"
 date: 2009-06-28T20:45:00Z
 tags:
   - science/computer-science

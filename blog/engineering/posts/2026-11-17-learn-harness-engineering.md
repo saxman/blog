@@ -1,5 +1,5 @@
 ---
-title: Learn Harness Engineering
+title: "Learn Harness Engineering: A Project-Based Course on AI Agent Harnesses"
 date: 2026-11-17
 published:
 tags:

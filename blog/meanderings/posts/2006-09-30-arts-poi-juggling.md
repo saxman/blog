@@ -1,5 +1,5 @@
 ---
-title: "Arts: Poi (juggling)"
+title: "Arts: Poi (Juggling) — Swinging Tethered Weights"
 date: 2006-09-30T12:20:00Z
 tags:
   - arts/performance

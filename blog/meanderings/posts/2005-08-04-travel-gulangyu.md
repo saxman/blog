@@ -1,5 +1,5 @@
 ---
-title: "Travel: Gulangyu"
+title: "Travel: Gulangyu — Xiamen's Car-Free Colonial Island"
 date: 2005-08-04T19:26:00Z
 tags:
   - culture/china

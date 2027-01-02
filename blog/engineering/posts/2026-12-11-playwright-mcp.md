@@ -1,5 +1,5 @@
 ---
-title: Playwright MCP
+title: "Playwright MCP: Browser Automation for AI Agents"
 date: 2026-12-11
 published:
 tags:

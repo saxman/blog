@@ -1,5 +1,5 @@
 ---
-title: "History: Code of Hammurabi"
+title: "History: Code of Hammurabi — Babylon's Ancient Law Code"
 date: 2013-09-22T13:38:00Z
 tags:
   - history

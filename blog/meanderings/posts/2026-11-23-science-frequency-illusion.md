@@ -1,5 +1,5 @@
 ---
-title: "Science: Frequency illusion"
+title: "Science: Frequency Illusion — The Baader–Meinhof Phenomenon"
 date: 2026-11-23T05:44:50-08:00
 tags:
   - science/psychology

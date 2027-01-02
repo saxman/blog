@@ -1,5 +1,5 @@
 ---
-title: "Arts: Fall Reading List"
+title: "Arts: Fall Reading List — Books Carried Over from Summer"
 date: 2005-08-23T20:52:00Z
 tags:
   - arts/literature

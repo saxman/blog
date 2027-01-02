@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Appeal to ridicule"
+title: "Philosophy: Appeal to Ridicule — Mockery as a Fallacy"
 date: 2026-11-18T12:31:02-08:00
 tags:
   - philosophy/logic

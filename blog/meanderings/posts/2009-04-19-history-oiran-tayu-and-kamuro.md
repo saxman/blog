@@ -1,5 +1,5 @@
 ---
-title: "History: Oiran, Tayu, and Kamuro"
+title: "History: Oiran, Tayū, and Kamuro — Ranks of Edo-Period Courtesans"
 date: 2009-04-19T11:49:00Z
 tags:
   - history

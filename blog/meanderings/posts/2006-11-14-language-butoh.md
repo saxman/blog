@@ -1,5 +1,5 @@
 ---
-title: "Language: Butoh"
+title: "Language: Butoh — Japanese Avant-Garde Dance Theater"
 date: 2006-11-14T15:55:00Z
 tags:
   - language/japanese

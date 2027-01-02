@@ -1,5 +1,5 @@
 ---
-title: "Science: Sleeper effect"
+title: "Science: Sleeper Effect — Delayed Persuasion from Discounted Messages"
 date: 2006-01-25T22:15:00Z
 tags:
   - science/psychology

@@ -1,5 +1,5 @@
 ---
-title: "Arts: Ella Wheeler Wilcox"
+title: "Arts: Ella Wheeler Wilcox — American Poet of \"Laugh, and the World Laughs with You\""
 date: 2006-09-30T12:19:00Z
 tags:
   - arts/poetry

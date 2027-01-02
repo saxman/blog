@@ -1,5 +1,5 @@
 ---
-title: "Language: Petrichor"
+title: "Language: Petrichor — The Earthy Scent of Rain"
 date: 2026-04-19T21:50:29Z
 tags:
   - language/english

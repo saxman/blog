@@ -1,5 +1,5 @@
 ---
-title: "Culture: Names of Japan"
+title: "Culture: Names of Japan — Nihon, Nippon, and Other Names for the Country"
 date: 2007-06-10T15:12:00Z
 tags:
   - culture/japan

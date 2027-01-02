@@ -1,5 +1,5 @@
 ---
-title: Four Kinds of Multiplayer
+title: "Four Kinds of Multiplayer: Making AI a Team Technology"
 date: 2026-12-10
 published: 2026-11-30
 tags:

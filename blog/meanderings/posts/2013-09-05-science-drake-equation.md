@@ -1,5 +1,5 @@
 ---
-title: "Science: Drake equation"
+title: "Science: Drake Equation — Estimating Alien Civilizations"
 date: 2013-09-05T00:19:00Z
 tags:
   - science/astronomy

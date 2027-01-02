@@ -1,5 +1,5 @@
 ---
-title: "History: Sator Square"
+title: "History: Sator Square — The Ancient Latin Palindrome"
 date: 2014-12-16T20:52:00Z
 tags:
   - history

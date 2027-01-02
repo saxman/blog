@@ -1,5 +1,5 @@
 ---
-title: "Food: Arare"
+title: "Food: Arare — Japanese Rice Crackers"
 date: 2009-04-19T13:28:00Z
 tags:
   - food

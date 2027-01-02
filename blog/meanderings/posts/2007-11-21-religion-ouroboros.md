@@ -1,5 +1,5 @@
 ---
-title: "Religion: Ouroboros"
+title: "Religion: Ouroboros — The Serpent Eating Its Own Tail"
 date: 2007-11-21T03:40:00Z
 tags:
   - language/english

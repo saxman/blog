@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Wabi-sabi"
+title: "Philosophy: Wabi-sabi — The Beauty of Imperfection and Impermanence"
 date: 2005-01-19T07:36:00Z
 tags:
   - philosophy/aesthetics

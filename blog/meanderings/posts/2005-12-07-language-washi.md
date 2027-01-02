@@ -1,5 +1,5 @@
 ---
-title: "Language: Washi"
+title: "Language: Washi — Traditional Japanese Paper"
 date: 2005-12-07T20:29:00Z
 tags:
   - language/japanese

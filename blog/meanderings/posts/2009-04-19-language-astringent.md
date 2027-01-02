@@ -1,5 +1,5 @@
 ---
-title: "Language: Astringent"
+title: "Language: Astringent — Causing Tissues to Contract"
 date: 2009-04-19T13:29:00Z
 tags:
   - language/english

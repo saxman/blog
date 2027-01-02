@@ -1,5 +1,5 @@
 ---
-title: SkillsLLM
+title: "SkillsLLM: A Directory of AI Agent Skills and MCP Servers"
 date: 2026-12-01
 published:
 tags:

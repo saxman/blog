@@ -1,5 +1,5 @@
 ---
-title: "Mathematics: Golden ratio"
+title: "Mathematics: Golden Ratio — The Divine Proportion"
 date: 2010-01-31T06:30:00Z
 tags:
   - mathematics

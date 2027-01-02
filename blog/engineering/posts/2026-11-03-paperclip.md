@@ -1,5 +1,5 @@
 ---
-title: "Paperclip"
+title: "Paperclip: A Virtual Filesystem of Scientific Knowledge for AI Agents"
 date: 2026-11-03
 tags:
   - engineering/ai/tools

@@ -1,5 +1,5 @@
 ---
-title: "LangChain Skills"
+title: "LangChain Skills: Agent Skills for Building with LangChain and LangGraph"
 date: 2026-11-03
 tags:
   - engineering/ai/agent-skills

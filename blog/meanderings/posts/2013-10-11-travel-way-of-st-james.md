@@ -1,5 +1,5 @@
 ---
-title: "Travel: Way of St. James"
+title: "Travel: Way of St. James — The Camino de Santiago Pilgrimage"
 date: 2013-10-11T19:36:00Z
 tags:
   - travel

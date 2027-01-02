@@ -1,5 +1,5 @@
 ---
-title: "Language: Ateji"
+title: "Language: Ateji — Kanji Used for Sound"
 date: 2009-04-19T12:42:00Z
 tags:
   - language/japanese

@@ -1,5 +1,5 @@
 ---
-title: "Science: Orthomolecular medicine"
+title: "Science: Orthomolecular Medicine — Megavitamin Therapy"
 date: 2007-06-09T01:46:00Z
 tags:
   - science/medicine

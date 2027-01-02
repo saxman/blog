@@ -1,5 +1,5 @@
 ---
-title: "Food: Hunan Tofu"
+title: "Food: Hunan Tofu — Tofu in Black Bean Sauce Recipe"
 date: 2006-09-06T00:21:00Z
 tags:
   - food/recipes

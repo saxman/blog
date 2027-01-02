@@ -1,5 +1,5 @@
 ---
-title: "Claude Code Router"
+title: "Claude Code Router: A Local Model Gateway for Coding Agents"
 date: 2026-11-03
 tags:
   - engineering/ai/tools

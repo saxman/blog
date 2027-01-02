@@ -1,5 +1,5 @@
 ---
-title: "History: Great Flood of 1862"
+title: "History: Great Flood of 1862 — The West's Largest Recorded Flood"
 date: 2026-12-05T08:10:46-08:00
 tags:
   - history

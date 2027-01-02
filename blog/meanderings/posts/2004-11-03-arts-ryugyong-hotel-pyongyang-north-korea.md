@@ -1,5 +1,5 @@
 ---
-title: "Arts: Ryugyong Hotel, Pyongyang, North Korea"
+title: "Arts: Ryugyong Hotel, Pyongyang — North Korea's Unfinished Orwellian Pyramid"
 date: 2004-11-03T21:40:00Z
 tags:
   - arts/architecture

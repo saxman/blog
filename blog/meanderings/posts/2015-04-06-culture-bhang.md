@@ -1,5 +1,5 @@
 ---
-title: "Culture: Bhang"
+title: "Culture: Bhang — India's Traditional Cannabis Drink"
 date: 2015-04-06T18:01:00Z
 tags:
   - culture/india

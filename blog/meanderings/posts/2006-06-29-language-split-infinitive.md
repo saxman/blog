@@ -1,5 +1,5 @@
 ---
-title: "Language: Split Infinitive"
+title: "Language: Split Infinitive — To Boldly Go"
 date: 2006-06-29T19:15:00Z
 tags:
   - language/english

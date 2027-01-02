@@ -1,5 +1,5 @@
 ---
-title: "History: Eromenos"
+title: "History: Eromenos — The Youth in Classical Greek Pederasty"
 date: 2009-04-20T15:41:00Z
 tags:
   - language/greek

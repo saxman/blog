@@ -1,5 +1,5 @@
 ---
-title: "Culture: Honne and tatemae"
+title: "Culture: Honne and Tatemae — True Feelings vs. Public Façade"
 date: 2009-05-03T22:18:00Z
 tags:
   - language/japanese

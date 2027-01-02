@@ -1,5 +1,5 @@
 ---
-title: "Folklore: Cryptid"
+title: "Folklore: Cryptid — Creatures Like Bigfoot and Nessie"
 date: 2014-03-13T19:43:00Z
 tags:
   - language/english

@@ -1,5 +1,5 @@
 ---
-title: "aipoch/open-science"
+title: "aipoch/open-science: A Local-First AI Research Workbench"
 date: 2026-11-03
 tags:
   - engineering/ai/for-science

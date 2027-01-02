@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Bernard d'Espagnat"
+title: "Philosophy: Bernard d'Espagnat — Physicist of \"Veiled Reality\""
 date: 2009-05-05T16:25:00Z
 tags:
   - philosophy

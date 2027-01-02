@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Miyabi"
+title: "Philosophy: Miyabi — Japanese Courtly Elegance"
 date: 2014-11-20T01:10:00Z
 tags:
   - philosophy/aesthetics

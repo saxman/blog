@@ -1,5 +1,5 @@
 ---
-title: "Science: Synesthesia"
+title: "Science: Synesthesia — When the Senses Cross"
 date: 2005-09-01T19:04:00Z
 tags:
   - science/psychology

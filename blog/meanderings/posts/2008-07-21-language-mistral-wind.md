@@ -1,5 +1,5 @@
 ---
-title: "Language: Mistral (wind)"
+title: "Language: Mistral (Wind) — The Cold Wind of Southern France"
 date: 2008-07-21T00:05:00Z
 tags:
   - language/french

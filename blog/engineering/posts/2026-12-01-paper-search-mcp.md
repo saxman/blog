@@ -1,5 +1,5 @@
 ---
-title: Paper Search MCP
+title: "Paper Search MCP: An MCP Server for Searching Academic Papers"
 date: 2026-12-01
 published:
 tags:

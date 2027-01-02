@@ -1,5 +1,5 @@
 ---
-title: "History: Towers of Bologna"
+title: "History: Towers of Bologna — The Medieval Skyscrapers of Italy"
 date: 2015-01-10T00:53:00Z
 tags:
   - history

@@ -1,5 +1,5 @@
 ---
-title: "Language: Alea iacta est"
+title: "Language: Alea iacta est — \"The Die Is Cast\""
 date: 2008-07-23T22:38:00Z
 tags:
   - language/latin

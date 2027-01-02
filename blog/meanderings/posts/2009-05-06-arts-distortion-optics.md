@@ -1,5 +1,5 @@
 ---
-title: "Arts: Distortion (optics)"
+title: "Arts: Distortion (Optics) — Barrel and Pincushion Lens Effects"
 date: 2009-05-06T15:19:00Z
 tags:
   - arts/photography

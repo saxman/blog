@@ -1,5 +1,5 @@
 ---
-title: "Arts: Yoshida Kenkō"
+title: "Arts: Yoshida Kenkō — Author of the Zuihitsu Classic Essays in Idleness"
 date: 2005-01-11T16:51:00Z
 tags:
   - arts/literature

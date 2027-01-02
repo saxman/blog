@@ -1,5 +1,5 @@
 ---
-title: "Arts: Mozart"
+title: "Arts: Mozart — In His Own Words"
 date: 2018-06-19T17:58:00Z
 tags:
   - arts/music

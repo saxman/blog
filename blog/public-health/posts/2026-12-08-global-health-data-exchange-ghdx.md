@@ -1,5 +1,5 @@
 ---
-title: Global Health Data Exchange (GHDx)
+title: "Global Health Data Exchange (GHDx): IHME's Global Health Data Catalog"
 date: 2026-12-08
 published:
 tags:

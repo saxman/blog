@@ -1,5 +1,5 @@
 ---
-title: "Language: Tokonoma"
+title: "Language: Tokonoma — The Japanese Display Alcove"
 date: 2014-08-16T01:33:00Z
 tags:
   - language/japanese

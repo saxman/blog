@@ -1,5 +1,5 @@
 ---
-title: "Science: Semelparity and iteroparity"
+title: "Science: Semelparity and Iteroparity — Breeding Once vs. Many Times"
 date: 2014-02-12T06:11:00Z
 tags:
   - science/biology

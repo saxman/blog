@@ -1,5 +1,5 @@
 ---
-title: "Martial Arts: Rei"
+title: "Martial Arts: Rei — Bowing and Respect"
 date: 2005-08-03T15:29:00Z
 tags:
   - martial-arts

@@ -1,5 +1,5 @@
 ---
-title: "Arts: High dynamic range imaging"
+title: "Arts: High Dynamic Range Imaging — Capturing Light and Shadow in Photos"
 date: 2009-05-26T23:35:00Z
 tags:
   - arts/photography

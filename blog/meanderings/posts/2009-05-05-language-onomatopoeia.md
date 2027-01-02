@@ -1,5 +1,5 @@
 ---
-title: "Language: Onomatopoeia"
+title: "Language: Onomatopoeia — Words That Imitate Sounds"
 date: 2009-05-05T14:34:00Z
 tags:
   - language/english

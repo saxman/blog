@@ -1,5 +1,5 @@
 ---
-title: "Science: Propolis"
+title: "Science: Propolis — The Resin Bees Use as Glue"
 date: 2009-07-23T15:29:00Z
 tags:
   - science/biology

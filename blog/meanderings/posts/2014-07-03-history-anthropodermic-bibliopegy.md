@@ -1,5 +1,5 @@
 ---
-title: "History: Anthropodermic bibliopegy"
+title: "History: Anthropodermic Bibliopegy — Books Bound in Human Skin"
 date: 2014-07-03T10:26:00Z
 tags:
   - history

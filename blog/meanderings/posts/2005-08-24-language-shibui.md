@@ -1,5 +1,5 @@
 ---
-title: "Language: Shibui"
+title: "Language: Shibui — Subtle, Understated Beauty"
 date: 2005-08-24T14:58:00Z
 tags:
   - language/japanese

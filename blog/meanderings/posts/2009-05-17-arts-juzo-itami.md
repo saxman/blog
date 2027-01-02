@@ -1,5 +1,5 @@
 ---
-title: "Arts: Juzo Itami"
+title: "Arts: Juzo Itami — Director of Tampopo"
 date: 2009-05-17T19:44:00Z
 tags:
   - arts/film

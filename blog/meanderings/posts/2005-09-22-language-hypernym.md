@@ -1,5 +1,5 @@
 ---
-title: "Language: Hypernym"
+title: "Language: Hypernym — A Word for a Broader Category"
 date: 2005-09-22T20:40:00Z
 tags:
   - linguistics

@@ -1,5 +1,5 @@
 ---
-title: "Science: Jenks natural breaks optimization"
+title: "Science: Jenks Natural Breaks — Classifying Data for Choropleth Maps"
 date: 2014-03-08T02:58:00Z
 tags:
   - mathematics

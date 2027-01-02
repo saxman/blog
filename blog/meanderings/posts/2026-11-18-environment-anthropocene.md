@@ -1,5 +1,5 @@
 ---
-title: "Environment: Anthropocene"
+title: "Environment: Anthropocene — The Age of Human Impact on Earth"
 date: 2026-11-18T12:43:58-08:00
 tags:
   - environment

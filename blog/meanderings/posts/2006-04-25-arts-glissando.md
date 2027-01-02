@@ -1,5 +1,5 @@
 ---
-title: "Arts: Glissando"
+title: "Arts: Glissando — A Musical Glide Between Pitches"
 date: 2006-04-25T23:47:00Z
 tags:
   - arts/music

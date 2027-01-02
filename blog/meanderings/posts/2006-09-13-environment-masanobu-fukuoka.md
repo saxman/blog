@@ -1,5 +1,5 @@
 ---
-title: "Environment: Masanobu Fukuoka"
+title: "Environment: Masanobu Fukuoka — Pioneer of Natural Farming"
 date: 2006-09-13T15:57:00Z
 tags:
   - environment

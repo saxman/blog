@@ -1,5 +1,5 @@
 ---
-title: "Language: Tsundere"
+title: "Language: Tsundere — The Cold-Then-Warm Character Archetype"
 date: 2026-11-17T17:09:52-08:00
 tags:
   - culture/japan

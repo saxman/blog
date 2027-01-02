@@ -1,5 +1,5 @@
 ---
-title: 12-Factor Agents
+title: "12-Factor Agents: Principles for Production-Grade LLM Software"
 date: 2026-11-17
 published:
 tags:

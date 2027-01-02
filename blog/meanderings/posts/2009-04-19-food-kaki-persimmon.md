@@ -1,5 +1,5 @@
 ---
-title: "Food: Kaki (Persimmon)"
+title: "Food: Kaki — The Japanese Persimmon"
 date: 2009-04-19T13:32:00Z
 tags:
   - food

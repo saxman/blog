@@ -1,5 +1,5 @@
 ---
-title: "Science: Hardy's paradox"
+title: "Science: Hardy's Paradox — A Quantum Thought Experiment"
 date: 2009-05-05T16:21:00Z
 tags:
   - philosophy

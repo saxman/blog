@@ -1,5 +1,5 @@
 ---
-title: "Arts: Ochaya and Yakata of Kyoto"
+title: "Arts: Ochaya and Yakata of Kyoto — Teahouses and Geisha Houses"
 date: 2009-04-19T11:59:00Z
 tags:
   - arts/photography

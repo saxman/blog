@@ -1,5 +1,5 @@
 ---
-title: "SciAgent-Skills"
+title: "SciAgent-Skills: A Skill Library for Scientific AI Agents"
 date: 2026-11-03
 tags:
   - engineering/ai/agent-skills

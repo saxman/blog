@@ -1,5 +1,5 @@
 ---
-title: "Technology: Uncanny valley"
+title: "Technology: Uncanny Valley — Why Near-Human Robots Feel Creepy"
 date: 2010-02-06T04:59:00Z
 tags:
   - technology

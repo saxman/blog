@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Arete"
+title: "Philosophy: Arete — The Greek Ideal of Excellence"
 date: 2014-03-08T02:57:00Z
 tags:
   - philosophy/ethics

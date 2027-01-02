@@ -1,5 +1,5 @@
 ---
-title: "Arts: Shodo (Japanese calligraphy)"
+title: "Arts: Shodo — The Art of Japanese Calligraphy"
 date: 2009-04-19T13:59:00Z
 tags:
   - arts/calligraphy

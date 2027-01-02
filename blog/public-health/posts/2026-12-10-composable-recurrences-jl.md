@@ -1,5 +1,5 @@
 ---
-title: ComposableRecurrences.jl
+title: "ComposableRecurrences.jl: A Julia Language for Discrete-Time Epidemic Models"
 date: 2026-12-10
 published:
 tags:

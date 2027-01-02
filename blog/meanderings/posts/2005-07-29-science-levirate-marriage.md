@@ -1,5 +1,5 @@
 ---
-title: "Science: Levirate marriage"
+title: "Science: Levirate Marriage — Marrying a Deceased Brother's Widow"
 date: 2005-07-29T14:25:00Z
 tags:
   - science/anthropology

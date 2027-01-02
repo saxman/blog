@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Panopticism"
+title: "Philosophy: Panopticism — Foucault on Surveillance and Power"
 date: 2015-03-27T17:10:00Z
 tags:
   - philosophy

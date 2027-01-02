@@ -1,5 +1,5 @@
 ---
-title: "Arts: \"Unique\" Works of Ludwig van Beethoven"
+title: "Arts: \"Unique\" Works of Ludwig van Beethoven — His One-of-a-Kind Compositions by Genre"
 date: 2005-02-07T16:10:00Z
 tags:
   - arts/music

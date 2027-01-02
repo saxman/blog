@@ -1,5 +1,5 @@
 ---
-title: "Strands Agents (AWS)"
+title: "Strands Agents (AWS): An Open-Source Agent SDK"
 date: 2026-11-03
 tags:
   - engineering/ai/registries

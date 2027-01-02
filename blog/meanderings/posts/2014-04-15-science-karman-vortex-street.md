@@ -1,5 +1,5 @@
 ---
-title: "Science: Kármán vortex street"
+title: "Science: Kármán Vortex Street — Alternating Vortices in Fluid Flow"
 date: 2014-04-15T19:22:00Z
 tags:
   - science/physics

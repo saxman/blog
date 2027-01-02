@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Jacques Derrida"
+title: "Philosophy: Jacques Derrida — Father of Deconstruction"
 date: 2007-05-16T00:21:00Z
 tags:
   - philosophy

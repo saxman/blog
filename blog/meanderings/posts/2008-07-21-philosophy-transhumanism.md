@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Transhumanism"
+title: "Philosophy: Transhumanism — Enhancing Humanity Through Technology"
 date: 2008-07-21T00:04:00Z
 tags:
   - language/english

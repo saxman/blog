@@ -1,5 +1,5 @@
 ---
-title: "Science: Ontology (information science)"
+title: "Science: Ontology (Information Science) — Formal Models of Concepts and Relationships"
 date: 2005-09-22T20:40:00Z
 tags:
   - science/computer-science

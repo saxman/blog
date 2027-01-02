@@ -1,5 +1,5 @@
 ---
-title: "Arts: Zuihitsu"
+title: "Arts: Zuihitsu — The Japanese Miscellany Essay Form"
 date: 2005-01-19T07:36:00Z
 tags:
   - arts/literature

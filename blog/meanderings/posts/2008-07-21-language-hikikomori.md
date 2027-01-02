@@ -1,5 +1,5 @@
 ---
-title: "Language: Hikikomori"
+title: "Language: Hikikomori — Extreme Social Withdrawal"
 date: 2008-07-21T00:03:00Z
 tags:
   - language/japanese

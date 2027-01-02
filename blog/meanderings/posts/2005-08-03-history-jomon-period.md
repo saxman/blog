@@ -1,5 +1,5 @@
 ---
-title: "History: Jōmon period"
+title: "History: Jōmon Period — Prehistoric Japan's Pottery Culture"
 date: 2005-08-03T14:29:00Z
 tags:
   - history

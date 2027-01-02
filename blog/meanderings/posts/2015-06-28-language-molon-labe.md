@@ -1,5 +1,5 @@
 ---
-title: "Language: Molon labe"
+title: "Language: Molon labe — \"Come and Take Them\""
 date: 2015-06-28T06:09:00Z
 tags:
   - language/greek

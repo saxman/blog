@@ -1,5 +1,5 @@
 ---
-title: "Science: Schlieren"
+title: "Science: Schlieren — Visualizing Density Differences in Transparent Media"
 date: 2026-11-25T14:51:36-08:00
 tags:
   - science/physics

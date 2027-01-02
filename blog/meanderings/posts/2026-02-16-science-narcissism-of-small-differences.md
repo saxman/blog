@@ -1,5 +1,5 @@
 ---
-title: "Science: Narcissism of small differences"
+title: "Science: Narcissism of Small Differences — Why Close Neighbors Feud"
 date: 2026-02-16T00:54:00Z
 tags:
   - science/psychology

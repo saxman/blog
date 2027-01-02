@@ -1,5 +1,5 @@
 ---
-title: Human Context Protocol
+title: "Human Context Protocol: User-Controlled Personal Context for AI Agents"
 date: 2026-11-19
 published:
 tags:

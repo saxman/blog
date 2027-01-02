@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Modus ponens"
+title: "Philosophy: Modus ponens — Affirming the Antecedent"
 date: 2005-08-02T18:59:00Z
 tags:
   - philosophy/logic

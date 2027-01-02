@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Chinese room"
+title: "Philosophy: Chinese Room — Searle's Argument Against Machine Understanding"
 date: 2013-08-30T17:05:00Z
 tags:
   - philosophy

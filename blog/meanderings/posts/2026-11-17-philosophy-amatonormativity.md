@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Amatonormativity"
+title: "Philosophy: Amatonormativity — The Assumption That Everyone Wants Romance"
 date: 2026-11-17T10:55:25-08:00
 tags:
   - philosophy/ethics

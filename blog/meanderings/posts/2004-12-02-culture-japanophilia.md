@@ -1,5 +1,5 @@
 ---
-title: "Culture: Japanophilia"
+title: "Culture: Japanophilia — Foreign Fascination with Japanese Culture"
 date: 2004-12-02T01:05:00Z
 tags:
   - culture/japan

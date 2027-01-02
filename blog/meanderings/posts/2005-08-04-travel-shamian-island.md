@@ -1,5 +1,5 @@
 ---
-title: "Travel: Shamian Island"
+title: "Travel: Shamian Island — Guangzhou's Colonial Concession"
 date: 2005-08-04T19:26:00Z
 tags:
   - culture/china

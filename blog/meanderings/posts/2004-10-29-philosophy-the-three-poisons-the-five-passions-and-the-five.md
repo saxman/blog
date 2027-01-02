@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: The Three Poisons, The Five Passions, and The Five Hindrances"
+title: "Philosophy: The Three Poisons, The Five Passions, and The Five Hindrances — Buddhist Obstacles to Enlightenment"
 date: 2004-10-29T03:10:00Z
 tags:
   - philosophy/buddhism

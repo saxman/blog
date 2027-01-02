@@ -1,5 +1,5 @@
 ---
-title: "Technology: Web Widgets"
+title: "Technology: Web Widgets — CSS Tabs and Other UI Snippets"
 date: 2004-10-13T20:27:00Z
 tags:
   - technology/web

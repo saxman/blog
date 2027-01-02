@@ -1,5 +1,5 @@
 ---
-title: "Language: Osaka Dialect"
+title: "Language: Osaka Dialect — Kansai-ben vs. Standard Japanese"
 date: 2004-10-04T14:59:00Z
 tags:
   - language/japanese

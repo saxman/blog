@@ -1,5 +1,5 @@
 ---
-title: "Religion: Apotheosis"
+title: "Religion: Apotheosis — Elevation to Divine Status"
 date: 2015-05-26T07:08:00Z
 tags:
   - religion

@@ -1,5 +1,5 @@
 ---
-title: "Science: Levenshtein distance"
+title: "Science: Levenshtein Distance — Measuring Edit Distance Between Strings"
 date: 2009-06-11T20:33:00Z
 tags:
   - science/computer-science

@@ -1,5 +1,5 @@
 ---
-title: "Philosophy: Hsin Hsin Ming"
+title: "Philosophy: Hsin Hsin Ming — The Zen Poem \"Faith in Mind\""
 date: 2009-04-20T14:41:00Z
 tags:
   - philosophy/buddhism

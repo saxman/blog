@@ -1,5 +1,5 @@
 ---
-title: "Arts: Ogive"
+title: "Arts: Ogive — The Pointed Gothic Arch"
 date: 2010-02-05T21:40:00Z
 tags:
   - language/french

@@ -1,5 +1,5 @@
 ---
-title: "Travel: Pudong"
+title: "Travel: Pudong — Shanghai's Modern Financial District"
 date: 2005-08-04T19:26:00Z
 tags:
   - culture/china

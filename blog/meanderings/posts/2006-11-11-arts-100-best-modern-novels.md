@@ -1,5 +1,5 @@
 ---
-title: "Arts: 100 Best Modern Novels"
+title: "Arts: 100 Best Modern Novels — The Modern Library List"
 date: 2006-11-11T18:42:00Z
 tags:
   - arts/literature

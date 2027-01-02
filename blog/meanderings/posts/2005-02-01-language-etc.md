@@ -1,5 +1,5 @@
 ---
-title: "Language: Etc."
+title: "Language: Etc. — \"And So Forth\""
 date: 2005-02-01T21:44:00Z
 tags:
   - language/latin

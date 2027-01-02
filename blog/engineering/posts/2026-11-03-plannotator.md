@@ -1,5 +1,5 @@
 ---
-title: "Plannotator"
+title: "Plannotator: Annotate and Review Agent Plans Before They Run"
 date: 2026-11-03
 tags:
   - engineering/ai/tools

@@ -1,5 +1,5 @@
 ---
-title: "Language: Yōkai"
+title: "Language: Yōkai — Supernatural Creatures of Japanese Folklore"
 date: 2007-05-31T21:36:00Z
 tags:
   - language/japanese

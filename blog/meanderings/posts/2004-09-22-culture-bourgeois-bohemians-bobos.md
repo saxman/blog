@@ -1,5 +1,5 @@
 ---
-title: "Culture: Bourgeois Bohemians (BoBos)"
+title: "Culture: Bourgeois Bohemians (BoBos) — The Affluent Counterculture Class"
 date: 2004-09-22T15:21:00Z
 tags:
   - culture

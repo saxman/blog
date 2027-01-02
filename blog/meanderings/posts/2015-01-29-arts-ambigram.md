@@ -1,5 +1,5 @@
 ---
-title: "Arts: Ambigram"
+title: "Arts: Ambigram — Words Readable from Multiple Orientations"
 date: 2015-01-29T10:31:00Z
 tags:
   - arts

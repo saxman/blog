@@ -1,5 +1,5 @@
 ---
-title: "History: 53 Stations of the Tōkaidō"
+title: "History: 53 Stations of the Tōkaidō — Rest Stops on Edo Japan's Great Highway"
 date: 2009-04-19T13:17:00Z
 tags:
   - history
