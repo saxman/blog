@@ -1,5 +1,5 @@
 ---
-title: The title is not shown in this excerpt.
+title: World models for biomedicine
 date: 2026-12-11
 published:
 tags:
